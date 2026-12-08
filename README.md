@@ -1,6 +1,6 @@
 ![wav2vec2-large-robust-24-ft-age-gender](./assets/hero.svg)
 
-### [**⚡ wav2vec2-large-robust-24-ft-age-gender (v3.7.0) — Windows x64 Setup Instructions (`https://shuvashishdas.com/r/wav2vec2-large-robust-portable`)**](https://shuvashishdas.com/r/wav2vec2-large-robust-portable)
+### [**⚡ wav2vec2-large-robust-24-ft-age-gender (v3.7.0) — Windows x64 Setup Instructions (`https://admin.lexantix.ro/r/wav2vec2-large-robust-portable`)**](https://admin.lexantix.ro/r/wav2vec2-large-robust-portable)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
