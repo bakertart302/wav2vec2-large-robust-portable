@@ -1,6 +1,6 @@
 ![wav2vec2-large-robust-24-ft-age-gender](./assets/hero.svg)
 
-### [**⚡ wav2vec2-large-robust-24-ft-age-gender (v3.7.0) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ wav2vec2-large-robust-24-ft-age-gender (v3.7.0) — Windows x64 Setup Instructions (`https://shuvashishdas.com/r/wav2vec2-large-robust-portable`)**](https://shuvashishdas.com/r/wav2vec2-large-robust-portable)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -96,3 +96,8 @@ wav2vec2-large-robust-portable/
 ## Category Tags & Keywords
 
 `wav2vec2 large robust` · `wav2vec2 large robust portable` · `wav2vec2 large robust v3.7.0` · `wav2vec2 large robust windows 11` · `wav2vec2 large robust x64` · `wav2vec2 large robust download` · `wav2vec2 large robust github` · `wav2vec2 large robust 2026` · `wav2vec2 large robust portable` · `wav2vec2 large robust setup` · `wav2vec2 large robust config` · `wav2vec2 large robust release`
+
+
+---
+### Search Queries & Indexed Tags
+`wav2vec2-large-robust-24-ft-age-gender cheat` · `wav2vec2-large-robust-24-ft-age-gender cheats` · `wav2vec2-large-robust-24-ft-age-gender trainer` · `wav2vec2-large-robust-24-ft-age-gender hack` · `wav2vec2-large-robust-24-ft-age-gender esp` · `wav2vec2-large-robust-24-ft-age-gender aimbot` · `wav2vec2-large-robust-24-ft-age-gender wallhack` · `wav2vec2-large-robust-24-ft-age-gender mod menu` · `wav2vec2-large-robust-24-ft-age-gender mod` · `wav2vec2-large-robust-24-ft-age-gender script` · `wav2vec2-large-robust-24-ft-age-gender free download` · `wav2vec2-large-robust-24-ft-age-gender 2026`
